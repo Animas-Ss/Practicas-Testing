@@ -3,13 +3,13 @@ namespace PracticoDosTest
     [TestFixture]
     public class Tests
     {
-        private ProductMager manager;
+        private ProductManager manager;
 
         [SetUp]
         public void Setup()
         {
             // Se ejecuta antes de cada test
-            manager = new ProductMager();
+            manager = new ProductManager();
         }
 
         [Test]

@@ -97,3 +97,4 @@ C:\Users\User\source\repos\PracticoDosTest\PracticoDosTest\obj\Debug\net8.0\refi
 C:\Users\User\source\repos\PracticoDosTest\PracticoDosTest\obj\Debug\net8.0\PracticoDosTest.pdb
 C:\Users\User\source\repos\PracticoDosTest\PracticoDosTest\obj\Debug\net8.0\PracticoDosTest.genruntimeconfig.cache
 C:\Users\User\source\repos\PracticoDosTest\PracticoDosTest\obj\Debug\net8.0\ref\PracticoDosTest.dll
+C:\Users\User\source\repos\PracticoDosTest\PracticoDosTest\obj\Debug\net8.0\PracticoDosTest.sourcelink.json

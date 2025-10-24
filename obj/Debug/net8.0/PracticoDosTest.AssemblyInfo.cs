@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PracticoDosTest")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+297b22e8fda4c847192c2320fc2fd5b5a2800777")]
 [assembly: System.Reflection.AssemblyProductAttribute("PracticoDosTest")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PracticoDosTest")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

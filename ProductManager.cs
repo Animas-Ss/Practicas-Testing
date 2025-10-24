@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace PracticoDosTest
 {
-    internal class ProductMager
+    internal class ProductManager
     {
         private List<Product> products = new List<Product>();
 
